@@ -13,7 +13,8 @@ Three full passes were run. The final pass is the source of record.
 | Accessibility | ARIA tabs with arrow-key navigation, labeled inputs, `aria-live` results, focus-visible outlines, and color plus text labels for every bin |
 | Mobile | 390×844 viewport: no horizontal overflow |
 | Print | The print stylesheet shows only the 3-item sign (`docs/screenshots/04-sign-print.png`) |
-| Video | `demo.mp4`: 2:01, 1280×720 H.264 + AAC. Real screen capture of the running app. Contact sheet reviewed: all 6 scenes match the narration. |
+| Video (v2, re-assembled) | `demo.mp4`: 2:01.0, 3,631 frames, H.264 yuv420p 1280×720 30 fps CFR + AAC 48 kHz stereo. Every clip is normalized before the concat-filter re-encode. A full decode (`ffmpeg -f null`) gives 0 errors. Frames at 1:44, 1:46, 1:50, 1:56, 1:59 and the last frame were checked: the summary and tech cards are crisp and the end card is clean through the final frame. |
+| Video (v1, superseded) | `demo.mp4`: 2:01, 1280×720 H.264 + AAC. Real screen capture of the running app. Contact sheet reviewed: all 6 scenes match the narration. |
 
 Bugs found and fixed during QA:
 1. The pizza-box search hid the greasy variant. Fixed with grouped condition rules.
@@ -21,3 +22,4 @@ Bugs found and fixed during QA:
 3. The audit grid re-rendered on every tap and lost its scroll position. Now only the tapped cell updates.
 4. The sticky header could cover tapped cells. Fixed with `scroll-padding-top`.
 5. The sign showed fewer than 3 items for clean bins. It now fills up with the city's tricky items.
+6. Video v1 had macroblocking on the end card (1:56–2:01) because the concat demuxer joined clips with mismatched audio layouts and timebases. It also cut back to "Sort it" at 1:49 during the tech narration. Fixed in `tools/assemble-video.sh`: every clip is normalized and joined with the concat filter, and 1:44–1:56 now shows a summary card and a "How it is built" card that match the narration.

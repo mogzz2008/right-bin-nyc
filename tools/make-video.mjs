@@ -55,6 +55,10 @@ for (const id of Object.keys(scenes)) {
 await browser.close();
 srv.close();
 
+// Final assembly is done by tools/assemble-video.sh (uniform normalize + concat filter).
+execFileSync('bash', [new URL('./assemble-video.sh', import.meta.url).pathname], { stdio: 'inherit' });
+process.exit(0);
+// Legacy assembly below is kept for reference only (unreachable).
 // Title and end cards
 const card = (name, lines, secs) => {
   const draw = lines.map((l) => `drawtext=text='${l.t.replace(/'/g, "\u2019").replace(/:/g, '\\:')}':fontcolor=${l.c || 'white'}:fontsize=${l.s}:x=(w-text_w)/2:y=${l.y}`).join(',');
