@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Right Bin NYC: sort it right, measure it, fix your building</title>
+  <meta name="description" content="Look up which NYC bin any item goes in (DSNY rules), see your community district's real diversion rate, and run a 2-minute bin audit that prints a sign for your building's top mistakes.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='8' width='20' height='20' rx='3' fill='%231f6fd1'/%3E%3Crect x='4' y='5' width='24' height='4' rx='2' fill='%231d8a4a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="logo" aria-hidden="true"></span><div><h1>Right Bin NYC</h1><p class="tag">Sort it right. Measure it. Fix your building.</p></div></div>
+    <nav role="tablist" aria-label="Sections">
+      <button role="tab" id="tab-sort" aria-controls="panel-sort" aria-selected="true">Sort it</button>
+      <button role="tab" id="tab-district" aria-controls="panel-district" aria-selected="false">My district</button>
+      <button role="tab" id="tab-audit" aria-controls="panel-audit" aria-selected="false">Bin audit</button>
+      <button role="tab" id="tab-quiz" aria-controls="panel-quiz" aria-selected="false">Sort Sprint</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="panel-sort" role="tabpanel" aria-labelledby="tab-sort">
+      <label for="q" class="big-label">What are you throwing out?</label>
+      <input id="q" type="search" autocomplete="off" placeholder="e.g. pizza box, juice box, vape battery" aria-describedby="q-hint">
+      <p id="q-hint" class="hint">Rules from the NYC Department of Sanitation (DSNY). Typos are OK. Works offline.</p>
+      <div id="results" aria-live="polite"></div>
+      <h2 class="sub">Tricky items people often get wrong</h2>
+      <div id="traps" class="chips"></div>
+    </section>
+
+    <section id="panel-district" role="tabpanel" aria-labelledby="tab-district" hidden>
+      <label for="cd" class="big-label">Your community district</label>
+      <select id="cd"></select>
+      <div id="district-card"></div>
+      <h2 class="sub">All 59 districts, last 12 months</h2>
+      <p class="hint" id="rank-hint"></p>
+      <div id="rank-table" class="table-wrap"></div>
+    </section>
+
+    <section id="panel-audit" role="tabpanel" aria-labelledby="tab-audit" hidden>
+      <p class="lead">Open one bin, spend two minutes tapping what you see, and get a score plus a printable sign for your building's top mistakes. Run it again in a month to measure the change.</p>
+      <div class="row">
+        <label>Building <input id="building" type="text" placeholder="e.g. 41-20 Judge St" maxlength="60"></label>
+        <label>Bin I opened
+          <select id="audit-bin">
+            <option value="trash">Trash</option>
+            <option value="mgp">Metal, Glass, Plastic &amp; Cartons</option>
+            <option value="paper">Mixed Paper &amp; Cardboard</option>
+            <option value="compost">Curbside Composting</option>
+          </select>
+        </label>
+      </div>
+      <input id="audit-filter" type="search" placeholder="Filter items…" aria-label="Filter audit items">
+      <div id="audit-grid" class="grid"></div>
+      <div id="audit-score" aria-live="polite"></div>
+      <div class="row">
+        <button id="audit-save" class="primary">Save audit</button>
+        <button id="audit-reset">Reset counts</button>
+        <button id="audit-print">Print sign</button>
+        <button id="audit-csv">Export CSV</button>
+      </div>
+      <div id="audit-history"></div>
+      <div id="sign" class="sign" aria-label="Printable sign"></div>
+    </section>
+
+    <section id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz" hidden>
+      <p class="lead">Ten items. Pick the bin. Heavy on the tricky ones.</p>
+      <div id="quiz"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Rules: <a href="https://www.nyc.gov/site/dsny/collection/residents/recycling.page" target="_blank" rel="noopener">DSNY</a> (checked Nov 27, 2026). Tonnage: <a href="https://data.cityofnewyork.us/City-Government/DSNY-Monthly-Tonnage-Data/ebb7-mvp5" target="_blank" rel="noopener">DSNY Monthly Tonnage, NYC Open Data</a>. Not affiliated with the City of New York. Audits are stored only in this browser.</p>
+  </footer>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

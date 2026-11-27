@@ -1,0 +1,26 @@
+[
+ {
+  "id": "s1",
+  "text": "Right Bin NYC. In my district, Elmhurst and Corona in Queens, only about twenty percent of what the Sanitation Department collects stays out of the trash. That is number thirty-one of fifty-nine districts. Composting is now mandatory citywide, but the rules are confusing, so good stuff ends up in landfill and a lithium battery in the trash can start a fire."
+ },
+ {
+  "id": "s2",
+  "text": "Step one: sort it. Type anything. A juice box is a carton, so it goes with metal, glass, and plastic, not paper. A pizza box depends on grease, so you see both rules. A vape battery can never go curbside. Every answer comes from the official DSNY page, and the lookup handles typos and works offline."
+ },
+ {
+  "id": "s3",
+  "text": "Step two: my district. This is real DSNY monthly tonnage from NYC Open Data for all fifty-nine community districts. Elmhurst's compost tonnage is up forty-six percent year over year, and if it matched the top district, almost eight thousand tons a year would leave the trash."
+ },
+ {
+  "id": "s4",
+  "text": "Step three, the part that changes behavior: the bin audit. A super or a resident opens one bin and taps what they see for two minutes. Here, forty-five percent of this trash bag belongs somewhere else, including a lithium battery, which is flagged first. Save it."
+ },
+ {
+  "id": "s5",
+  "text": "A month later, after the building puts up the sign, run it again. The misplaced rate drops, and the app shows the before and after. One click prints a sign with this building's own top three mistakes. Audits export to CSV so a building or a block association can track progress."
+ },
+ {
+  "id": "s6",
+  "text": "Finally, Sort Sprint, a ten-question game focused on the tricky items, for kids, roommates, and tenant meetings. Right Bin NYC: sort it right, measure it, and fix your building. It is built with plain JavaScript, fifty-six unit tests and thirty-four browser checks, and it is open source."
+ }
+]

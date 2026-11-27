@@ -1,0 +1,36 @@
+PASS  app boots
+PASS  search "juice box" → cartons go in MGP  (juice-box mgp)
+PASS  trap warning shown for juice box
+PASS  search "vape battery" → special drop-off
+PASS  typo "styrofom" → foam
+PASS  pizza box shows lightly-soiled and greasy variants  (pizza-light,pizza-greasy)
+PASS  no-match shows guidance
+PASS  most-missed chips render  (14)
+PASS  chip click fills search
+PASS  result links to an official DSNY page  (https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page)
+PASS  district tab shows panel
+PASS  default district is QN04 Elmhurst/Corona
+PASS  ranking table has 59 districts  (59)
+PASS  selected district highlighted
+PASS  sparkline rendered
+PASS  changing district updates card
+PASS  district choice persists across reload
+PASS  cell shows its live count  (6)
+PASS  trash audit misplaced rate = 45%  (0.45)
+PASS  hazard warning shown
+PASS  right-click removes one (9/19)  (0.474)
+PASS  second audit = 1 of 10 misplaced  (0.1 {"chip-bag":9,"food-scraps":1})
+PASS  before/after comparison shows improvement  (-0.374)
+PASS  building name rendered as text (no HTML injection)
+PASS  audit filter narrows grid  (plastic-toy,alkaline,li-ion,ebike-battery,button-cell)
+PASS  print view shows only the 3-item sign
+PASS  CSV export has header + 2 audits  (2026-11-27,<img src=x onerror=alert(1)> 41-20 Judge St,trash,19,9,0.474,1,Lithium-ion or rechargeable battery)
+PASS  hash routes to Sort Sprint
+PASS  quiz scores 8/10 with 2 deliberate misses  (8)
+PASS  misses are explained
+PASS  arrow keys move between tabs
+PASS  mobile: no horizontal overflow  (0)
+PASS  ?q= deep link works
+PASS  zero console errors
+
+34/34 browser checks passed

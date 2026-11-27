@@ -1,0 +1,68 @@
+
+> right-bin-nyc@1.0.0 test
+> node --test "tests/*.test.mjs"
+
+✔ trash audit counts recyclables, compost and hazards as misplaced (1.489963ms)
+✔ recycling-bin audit flags plastic bags and foam (0.133209ms)
+✔ bad input is rejected or ignored safely (0.393961ms)
+✔ grades and comparison (0.197569ms)
+✔ CSV export escapes building names (0.407359ms)
+✔ quiz rounds are deterministic, unique, trap-heavy and scorable (0.7634ms)
+✔ diversion math (0.661095ms)
+✔ sumMonths, trailing, gapTons (0.742452ms)
+✔ rank and yoy (1.378554ms)
+✔ real data: 59 districts, contiguous months, sane values (7.856943ms)
+✔ build script reproduces the shipped data from the raw export (14.606914ms)
+✔ every item has a valid bin, a source and a note (1.748664ms)
+✔ ids are unique and aliases are not duplicated across items (1.002087ms)
+✔ DSNY rule: milk-carton → mgp (0.132985ms)
+✔ DSNY rule: juice-box → mgp (0.073966ms)
+✔ DSNY rule: paper-cup → paper (1.755065ms)
+✔ DSNY rule: pizza-light → paper (0.09154ms)
+✔ DSNY rule: pizza-greasy → compost (0.151297ms)
+✔ DSNY rule: napkins → compost (0.055596ms)
+✔ DSNY rule: meat-bones → compost (0.367204ms)
+✔ DSNY rule: plastic-bag → trash (1.015886ms)
+✔ DSNY rule: foam → trash (0.162478ms)
+✔ DSNY rule: ice-cream-tub → trash (0.044474ms)
+✔ DSNY rule: drinking-glass → trash (0.038412ms)
+✔ DSNY rule: light-bulb → trash (0.195576ms)
+✔ DSNY rule: li-ion → special (0.432792ms)
+✔ DSNY rule: phone → special (0.053238ms)
+✔ DSNY rule: alkaline → trash (0.028268ms)
+✔ DSNY rule: ink → trash (0.023792ms)
+✔ DSNY rule: pet-waste → trash (0.120978ms)
+✔ DSNY rule: coffee-pod-metal → mgp (0.02394ms)
+✔ DSNY rule: aerosol → mgp (0.021112ms)
+✔ DSNY rule: xmas-tree → compost (0.022396ms)
+✔ all five bins are used (0.136538ms)
+✔ normalize and stem (1.910189ms)
+✔ editDistance (0.311728ms)
+✔ search "juice box" → juice-box (4.323241ms)
+✔ search "milk carton" → milk-carton (1.645307ms)
+✔ search "pizza box" → pizza-light (1.505716ms)
+✔ search "greasy pizza box" → pizza-greasy (4.252863ms)
+✔ search "vape battery" → li-ion (1.034493ms)
+✔ search "styrofoam" → foam (0.608355ms)
+✔ search "amazon box" → cardboard (0.834474ms)
+✔ search "coffee cup" → paper-cup (1.262251ms)
+✔ search "chicken bones" → meat-bones (1.301165ms)
+✔ search "iphone" → phone (0.50585ms)
+✔ search "aa battery" → alkaline (0.498079ms)
+✔ search "plastic bag" → plastic-bag (0.933381ms)
+✔ search "christmas tree" → xmas-tree (0.719835ms)
+✔ search "christmas lights" → tanglers (0.71709ms)
+✔ search "soda cans" → alu-can (0.591686ms)
+✔ search "mirror" → drinking-glass (0.679714ms)
+✔ search "e-bike battery" → ebike-battery (0.45926ms)
+✔ typos still find the item (2.303431ms)
+✔ empty and nonsense queries (1.098047ms)
+✔ pizza box query surfaces both soiled variants (0.566051ms)
+ℹ tests 56
+ℹ suites 0
+ℹ pass 56
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 107.939716

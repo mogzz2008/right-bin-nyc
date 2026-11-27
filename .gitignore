@@ -1,0 +1,6 @@
+node_modules/
+video/*.webm
+video/s*.mp4
+video/title.mp4
+video/end.mp4
+video/list.txt
